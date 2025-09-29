@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vsidx
+*.cache
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Solution and project files (optional, but usually keep .sln and .csproj)
+# Only ignore user-specific files
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.assets.json
